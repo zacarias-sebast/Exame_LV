@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|c:\\users\\patrick\\documents\\projectos\\exame\\exame\\views\\frm_sessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|solutionrelative:exame\\views\\frm_sessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|c:\\users\\patrick\\documents\\projectos\\exame\\exame\\views\\frm_listar sessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|solutionrelative:exame\\views\\frm_listar sessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|c:\\users\\patrick\\documents\\projectos\\exame\\exame\\views\\frm_orador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|solutionrelative:exame\\views\\frm_orador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|c:\\users\\patrick\\documents\\projectos\\exame\\exame\\views\\frm_orador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|solutionrelative:exame\\views\\frm_orador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|c:\\users\\patrick\\documents\\projectos\\exame\\exame\\views\\frm_sessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|solutionrelative:exame\\views\\frm_sessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FD891AA0-EB6F-D127-A391-B2A19E50A70A}|exame\\exame.csproj|solutionrelative:exame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Frm_Sessao.cs",
+              "DocumentMoniker": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Views\\Frm_Sessao.cs",
+              "RelativeDocumentMoniker": "exame\\Views\\Frm_Sessao.cs",
+              "ToolTip": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Views\\Frm_Sessao.cs",
+              "RelativeToolTip": "exame\\Views\\Frm_Sessao.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA+wDUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T07:23:15.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Frm_listar Sessao.cs",
+              "DocumentMoniker": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Views\\Frm_listar Sessao.cs",
+              "RelativeDocumentMoniker": "exame\\Views\\Frm_listar Sessao.cs",
+              "ToolTip": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Views\\Frm_listar Sessao.cs*",
+              "RelativeToolTip": "exame\\Views\\Frm_listar Sessao.cs*",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAuwFIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T07:22:56.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Frm_Orador.cs",
+              "DocumentMoniker": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Views\\Frm_Orador.cs",
+              "RelativeDocumentMoniker": "exame\\Views\\Frm_Orador.cs",
+              "ToolTip": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Views\\Frm_Orador.cs",
+              "RelativeToolTip": "exame\\Views\\Frm_Orador.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T16:19:46.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Frm_Orador.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Views\\Frm_Orador.cs",
+              "RelativeDocumentMoniker": "exame\\Views\\Frm_Orador.cs",
+              "ToolTip": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Views\\Frm_Orador.cs [Projeto]",
+              "RelativeToolTip": "exame\\Views\\Frm_Orador.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T16:19:31.726Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Frm_Sessao.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Views\\Frm_Sessao.cs",
+              "RelativeDocumentMoniker": "exame\\Views\\Frm_Sessao.cs",
+              "ToolTip": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Views\\Frm_Sessao.cs [Projeto]",
+              "RelativeToolTip": "exame\\Views\\Frm_Sessao.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T16:19:25.924Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Form1.cs",
+              "RelativeDocumentMoniker": "exame\\Form1.cs",
+              "ToolTip": "C:\\Users\\Patrick\\Documents\\Projectos\\exame\\exame\\Form1.cs [Projeto]",
+              "RelativeToolTip": "exame\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T05:03:00.647Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
