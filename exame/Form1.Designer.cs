@@ -2,15 +2,8 @@
 {
     partial class Form1
     {
-        /// <summary>
-        ///  Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        ///  Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,224 +15,216 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
-            menuStrip1 = new MenuStrip();
-            arquivoToolStripMenuItem = new ToolStripMenuItem();
-            sairToolStripMenuItem = new ToolStripMenuItem();
-            eventoToolStripMenuItem = new ToolStripMenuItem();
-            novoEventoToolStripMenuItem = new ToolStripMenuItem();
-            listarEventoToolStripMenuItem = new ToolStripMenuItem();
-            oradorToolStripMenuItem = new ToolStripMenuItem();
-            novoOradorToolStripMenuItem = new ToolStripMenuItem();
-            listarOradorToolStripMenuItem = new ToolStripMenuItem();
-            participanteToolStripMenuItem = new ToolStripMenuItem();
-            novoParticipanteToolStripMenuItem = new ToolStripMenuItem();
-            listarParticipanteToolStripMenuItem = new ToolStripMenuItem();
-            patrocinadorToolStripMenuItem = new ToolStripMenuItem();
-            novoPatrocinadorToolStripMenuItem = new ToolStripMenuItem();
-            listarPatrocinadorToolStripMenuItem = new ToolStripMenuItem();
-            sessToolStripMenuItem = new ToolStripMenuItem();
-            novaSessãoToolStripMenuItem = new ToolStripMenuItem();
-            listarSessãoToolStripMenuItem = new ToolStripMenuItem();
-            bilheteToolStripMenuItem = new ToolStripMenuItem();
-            novoBilheteToolStripMenuItem = new ToolStripMenuItem();
-            listarBilheteToolStripMenuItem = new ToolStripMenuItem();
-            menuStrip1.SuspendLayout();
+            pnlSidebar = new Panel();
+            btnSair = new Button();
+            btnBilhete = new Button();
+            btnSessao = new Button();
+            btnPatrocinador = new Button();
+            btnParticipante = new Button();
+            btnOrador = new Button();
+            btnEvento = new Button();
+            lblLogo = new Label();
+            pnlConteudo = new Panel();
+            pnlSidebar.SuspendLayout();
             SuspendLayout();
             // 
-            // menuStrip1
+            // pnlSidebar
             // 
-            menuStrip1.ImageScalingSize = new Size(24, 24);
-            menuStrip1.Items.AddRange(new ToolStripItem[] { arquivoToolStripMenuItem, eventoToolStripMenuItem, oradorToolStripMenuItem, participanteToolStripMenuItem, patrocinadorToolStripMenuItem, sessToolStripMenuItem, bilheteToolStripMenuItem });
-            menuStrip1.Location = new Point(0, 0);
-            menuStrip1.Name = "menuStrip1";
-            menuStrip1.Size = new Size(1067, 33);
-            menuStrip1.TabIndex = 0;
-            menuStrip1.Text = "menuStrip1";
+            pnlSidebar.BackColor = Color.FromArgb(30, 41, 59);
+            pnlSidebar.Controls.Add(btnSair);
+            pnlSidebar.Controls.Add(btnBilhete);
+            pnlSidebar.Controls.Add(btnSessao);
+            pnlSidebar.Controls.Add(btnPatrocinador);
+            pnlSidebar.Controls.Add(btnParticipante);
+            pnlSidebar.Controls.Add(btnOrador);
+            pnlSidebar.Controls.Add(btnEvento);
+            pnlSidebar.Controls.Add(lblLogo);
+            pnlSidebar.Dock = DockStyle.Left;
+            pnlSidebar.Location = new Point(0, 0);
+            pnlSidebar.Name = "pnlSidebar";
+            pnlSidebar.Size = new Size(220, 548);
+            pnlSidebar.TabIndex = 0;
             // 
-            // arquivoToolStripMenuItem
+            // btnSair
             // 
-            arquivoToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { sairToolStripMenuItem });
-            arquivoToolStripMenuItem.Name = "arquivoToolStripMenuItem";
-            arquivoToolStripMenuItem.Size = new Size(91, 29);
-            arquivoToolStripMenuItem.Text = "Arquivo";
+            btnSair.BackColor = Color.FromArgb(45, 33, 33);
+            btnSair.Cursor = Cursors.Hand;
+            btnSair.FlatAppearance.BorderSize = 0;
+            btnSair.FlatStyle = FlatStyle.Flat;
+            btnSair.Font = new Font("Segoe UI", 11F);
+            btnSair.ForeColor = Color.FromArgb(252, 165, 165);
+            btnSair.Location = new Point(15, 400);
+            btnSair.Name = "btnSair";
+            btnSair.Padding = new Padding(15, 0, 0, 0);
+            btnSair.Size = new Size(190, 45);
+            btnSair.TabIndex = 7;
+            btnSair.Text = "Sair";
+            btnSair.TextAlign = ContentAlignment.MiddleLeft;
+            btnSair.UseVisualStyleBackColor = false;
+            btnSair.Click += sairToolStripMenuItem_Click;
             // 
-            // sairToolStripMenuItem
+            // btnBilhete
             // 
-            sairToolStripMenuItem.Name = "sairToolStripMenuItem";
-            sairToolStripMenuItem.Size = new Size(143, 34);
-            sairToolStripMenuItem.Text = "Sair";
-            sairToolStripMenuItem.Click += sairToolStripMenuItem_Click;
+            btnBilhete.BackColor = Color.FromArgb(30, 41, 59);
+            btnBilhete.Cursor = Cursors.Hand;
+            btnBilhete.FlatAppearance.BorderSize = 0;
+            btnBilhete.FlatAppearance.MouseOverBackColor = Color.FromArgb(51, 65, 85);
+            btnBilhete.FlatStyle = FlatStyle.Flat;
+            btnBilhete.Font = new Font("Segoe UI", 11F);
+            btnBilhete.ForeColor = Color.White;
+            btnBilhete.Location = new Point(15, 350);
+            btnBilhete.Name = "btnBilhete";
+            btnBilhete.Padding = new Padding(15, 0, 0, 0);
+            btnBilhete.Size = new Size(190, 45);
+            btnBilhete.TabIndex = 6;
+            btnBilhete.Text = "Bilhete";
+            btnBilhete.TextAlign = ContentAlignment.MiddleLeft;
+            btnBilhete.UseVisualStyleBackColor = false;
+            btnBilhete.Click += listarBilheteToolStripMenuItem_Click;
             // 
-            // eventoToolStripMenuItem
+            // btnSessao
             // 
-            eventoToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { novoEventoToolStripMenuItem, listarEventoToolStripMenuItem });
-            eventoToolStripMenuItem.Name = "eventoToolStripMenuItem";
-            eventoToolStripMenuItem.Size = new Size(82, 29);
-            eventoToolStripMenuItem.Text = "Evento";
+            btnSessao.BackColor = Color.FromArgb(30, 41, 59);
+            btnSessao.Cursor = Cursors.Hand;
+            btnSessao.FlatAppearance.BorderSize = 0;
+            btnSessao.FlatAppearance.MouseOverBackColor = Color.FromArgb(51, 65, 85);
+            btnSessao.FlatStyle = FlatStyle.Flat;
+            btnSessao.Font = new Font("Segoe UI", 11F);
+            btnSessao.ForeColor = Color.White;
+            btnSessao.Location = new Point(15, 300);
+            btnSessao.Name = "btnSessao";
+            btnSessao.Padding = new Padding(15, 0, 0, 0);
+            btnSessao.Size = new Size(190, 45);
+            btnSessao.TabIndex = 5;
+            btnSessao.Text = "Sessão";
+            btnSessao.TextAlign = ContentAlignment.MiddleLeft;
+            btnSessao.UseVisualStyleBackColor = false;
+            btnSessao.Click += listarSessãoToolStripMenuItem_Click;
             // 
-            // novoEventoToolStripMenuItem
+            // btnPatrocinador
             // 
-            novoEventoToolStripMenuItem.Name = "novoEventoToolStripMenuItem";
-            novoEventoToolStripMenuItem.Size = new Size(217, 34);
-            novoEventoToolStripMenuItem.Text = "Novo Evento";
-            novoEventoToolStripMenuItem.Click += novoEventoToolStripMenuItem_Click;
+            btnPatrocinador.BackColor = Color.FromArgb(30, 41, 59);
+            btnPatrocinador.Cursor = Cursors.Hand;
+            btnPatrocinador.FlatAppearance.BorderSize = 0;
+            btnPatrocinador.FlatAppearance.MouseOverBackColor = Color.FromArgb(51, 65, 85);
+            btnPatrocinador.FlatStyle = FlatStyle.Flat;
+            btnPatrocinador.Font = new Font("Segoe UI", 11F);
+            btnPatrocinador.ForeColor = Color.White;
+            btnPatrocinador.Location = new Point(15, 250);
+            btnPatrocinador.Name = "btnPatrocinador";
+            btnPatrocinador.Padding = new Padding(15, 0, 0, 0);
+            btnPatrocinador.Size = new Size(190, 45);
+            btnPatrocinador.TabIndex = 4;
+            btnPatrocinador.Text = "Patrocinador";
+            btnPatrocinador.TextAlign = ContentAlignment.MiddleLeft;
+            btnPatrocinador.UseVisualStyleBackColor = false;
+            btnPatrocinador.Click += listarPatrocinadorToolStripMenuItem_Click;
             // 
-            // listarEventoToolStripMenuItem
+            // btnParticipante
             // 
-            listarEventoToolStripMenuItem.Name = "listarEventoToolStripMenuItem";
-            listarEventoToolStripMenuItem.Size = new Size(217, 34);
-            listarEventoToolStripMenuItem.Text = "Listar Evento";
-            listarEventoToolStripMenuItem.Click += listarEventoToolStripMenuItem_Click;
+            btnParticipante.BackColor = Color.FromArgb(30, 41, 59);
+            btnParticipante.Cursor = Cursors.Hand;
+            btnParticipante.FlatAppearance.BorderSize = 0;
+            btnParticipante.FlatAppearance.MouseOverBackColor = Color.FromArgb(51, 65, 85);
+            btnParticipante.FlatStyle = FlatStyle.Flat;
+            btnParticipante.Font = new Font("Segoe UI", 11F);
+            btnParticipante.ForeColor = Color.White;
+            btnParticipante.Location = new Point(15, 200);
+            btnParticipante.Name = "btnParticipante";
+            btnParticipante.Padding = new Padding(15, 0, 0, 0);
+            btnParticipante.Size = new Size(190, 45);
+            btnParticipante.TabIndex = 3;
+            btnParticipante.Text = "Participante";
+            btnParticipante.TextAlign = ContentAlignment.MiddleLeft;
+            btnParticipante.UseVisualStyleBackColor = false;
+            btnParticipante.Click += listarParticipanteToolStripMenuItem_Click;
             // 
-            // oradorToolStripMenuItem
+            // btnOrador
             // 
-            oradorToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { novoOradorToolStripMenuItem, listarOradorToolStripMenuItem });
-            oradorToolStripMenuItem.Name = "oradorToolStripMenuItem";
-            oradorToolStripMenuItem.Size = new Size(85, 29);
-            oradorToolStripMenuItem.Text = "Orador";
+            btnOrador.BackColor = Color.FromArgb(30, 41, 59);
+            btnOrador.Cursor = Cursors.Hand;
+            btnOrador.FlatAppearance.BorderSize = 0;
+            btnOrador.FlatAppearance.MouseOverBackColor = Color.FromArgb(51, 65, 85);
+            btnOrador.FlatStyle = FlatStyle.Flat;
+            btnOrador.Font = new Font("Segoe UI", 11F);
+            btnOrador.ForeColor = Color.White;
+            btnOrador.Location = new Point(15, 150);
+            btnOrador.Name = "btnOrador";
+            btnOrador.Padding = new Padding(15, 0, 0, 0);
+            btnOrador.Size = new Size(190, 45);
+            btnOrador.TabIndex = 2;
+            btnOrador.Text = "Orador";
+            btnOrador.TextAlign = ContentAlignment.MiddleLeft;
+            btnOrador.UseVisualStyleBackColor = false;
+            btnOrador.Click += listarOradorToolStripMenuItem_Click;
             // 
-            // novoOradorToolStripMenuItem
+            // btnEvento
             // 
-            novoOradorToolStripMenuItem.Name = "novoOradorToolStripMenuItem";
-            novoOradorToolStripMenuItem.Size = new Size(220, 34);
-            novoOradorToolStripMenuItem.Text = "Novo Orador";
-            novoOradorToolStripMenuItem.Click += novoOradorToolStripMenuItem_Click;
+            btnEvento.BackColor = Color.FromArgb(30, 41, 59);
+            btnEvento.Cursor = Cursors.Hand;
+            btnEvento.FlatAppearance.BorderSize = 0;
+            btnEvento.FlatStyle = FlatStyle.Flat;
+            btnEvento.Font = new Font("Segoe UI", 11F);
+            btnEvento.ForeColor = Color.White;
+            btnEvento.Location = new Point(15, 100);
+            btnEvento.Name = "btnEvento";
+            btnEvento.Padding = new Padding(15, 0, 0, 0);
+            btnEvento.Size = new Size(190, 45);
+            btnEvento.TabIndex = 1;
+            btnEvento.Text = "Evento";
+            btnEvento.TextAlign = ContentAlignment.MiddleLeft;
+            btnEvento.UseVisualStyleBackColor = false;
+            btnEvento.Click += listarEventoToolStripMenuItem_Click;
             // 
-            // listarOradorToolStripMenuItem
+            // lblLogo
             // 
-            listarOradorToolStripMenuItem.Name = "listarOradorToolStripMenuItem";
-            listarOradorToolStripMenuItem.Size = new Size(220, 34);
-            listarOradorToolStripMenuItem.Text = "Listar Orador";
-            listarOradorToolStripMenuItem.Click += listarOradorToolStripMenuItem_Click;
+            lblLogo.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            lblLogo.ForeColor = Color.White;
+            lblLogo.Location = new Point(28, 9);
+            lblLogo.Name = "lblLogo";
+            lblLogo.Size = new Size(137, 67);
+            lblLogo.TabIndex = 0;
+            lblLogo.Text = "Menu";
+            lblLogo.TextAlign = ContentAlignment.MiddleLeft;
             // 
-            // participanteToolStripMenuItem
+            // pnlConteudo
             // 
-            participanteToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { novoParticipanteToolStripMenuItem, listarParticipanteToolStripMenuItem });
-            participanteToolStripMenuItem.Name = "participanteToolStripMenuItem";
-            participanteToolStripMenuItem.Size = new Size(119, 29);
-            participanteToolStripMenuItem.Text = "Participante";
-            // 
-            // novoParticipanteToolStripMenuItem
-            // 
-            novoParticipanteToolStripMenuItem.Name = "novoParticipanteToolStripMenuItem";
-            novoParticipanteToolStripMenuItem.Size = new Size(254, 34);
-            novoParticipanteToolStripMenuItem.Text = "Novo Participante";
-            novoParticipanteToolStripMenuItem.Click += novoParticipanteToolStripMenuItem_Click;
-            // 
-            // listarParticipanteToolStripMenuItem
-            // 
-            listarParticipanteToolStripMenuItem.Name = "listarParticipanteToolStripMenuItem";
-            listarParticipanteToolStripMenuItem.Size = new Size(254, 34);
-            listarParticipanteToolStripMenuItem.Text = "Listar Participante";
-            listarParticipanteToolStripMenuItem.Click += listarParticipanteToolStripMenuItem_Click;
-            // 
-            // patrocinadorToolStripMenuItem
-            // 
-            patrocinadorToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { novoPatrocinadorToolStripMenuItem, listarPatrocinadorToolStripMenuItem });
-            patrocinadorToolStripMenuItem.Name = "patrocinadorToolStripMenuItem";
-            patrocinadorToolStripMenuItem.Size = new Size(128, 29);
-            patrocinadorToolStripMenuItem.Text = "Patrocinador";
-            // 
-            // novoPatrocinadorToolStripMenuItem
-            // 
-            novoPatrocinadorToolStripMenuItem.Name = "novoPatrocinadorToolStripMenuItem";
-            novoPatrocinadorToolStripMenuItem.Size = new Size(263, 34);
-            novoPatrocinadorToolStripMenuItem.Text = "Novo Patrocinador";
-            novoPatrocinadorToolStripMenuItem.Click += novoPatrocinadorToolStripMenuItem_Click;
-            // 
-            // listarPatrocinadorToolStripMenuItem
-            // 
-            listarPatrocinadorToolStripMenuItem.Name = "listarPatrocinadorToolStripMenuItem";
-            listarPatrocinadorToolStripMenuItem.Size = new Size(263, 34);
-            listarPatrocinadorToolStripMenuItem.Text = "Listar Patrocinador";
-            listarPatrocinadorToolStripMenuItem.Click += listarPatrocinadorToolStripMenuItem_Click;
-            // 
-            // sessToolStripMenuItem
-            // 
-            sessToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { novaSessãoToolStripMenuItem, listarSessãoToolStripMenuItem });
-            sessToolStripMenuItem.Name = "sessToolStripMenuItem";
-            sessToolStripMenuItem.Size = new Size(83, 29);
-            sessToolStripMenuItem.Text = "Sessão";
-            // 
-            // novaSessãoToolStripMenuItem
-            // 
-            novaSessãoToolStripMenuItem.Name = "novaSessãoToolStripMenuItem";
-            novaSessãoToolStripMenuItem.Size = new Size(216, 34);
-            novaSessãoToolStripMenuItem.Text = "Nova Sessão";
-            novaSessãoToolStripMenuItem.Click += novaSessãoToolStripMenuItem_Click;
-            // 
-            // listarSessãoToolStripMenuItem
-            // 
-            listarSessãoToolStripMenuItem.Name = "listarSessãoToolStripMenuItem";
-            listarSessãoToolStripMenuItem.Size = new Size(216, 34);
-            listarSessãoToolStripMenuItem.Text = "Listar Sessão";
-            listarSessãoToolStripMenuItem.Click += listarSessãoToolStripMenuItem_Click;
-            // 
-            // bilheteToolStripMenuItem
-            // 
-            bilheteToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { novoBilheteToolStripMenuItem, listarBilheteToolStripMenuItem });
-            bilheteToolStripMenuItem.Name = "bilheteToolStripMenuItem";
-            bilheteToolStripMenuItem.Size = new Size(80, 29);
-            bilheteToolStripMenuItem.Text = "Bilhete";
-            // 
-            // novoBilheteToolStripMenuItem
-            // 
-            novoBilheteToolStripMenuItem.Name = "novoBilheteToolStripMenuItem";
-            novoBilheteToolStripMenuItem.Size = new Size(270, 34);
-            novoBilheteToolStripMenuItem.Text = "Novo Bilhete";
-            novoBilheteToolStripMenuItem.Click += novoBilheteToolStripMenuItem_Click;
-            // 
-            // listarBilheteToolStripMenuItem
-            // 
-            listarBilheteToolStripMenuItem.Name = "listarBilheteToolStripMenuItem";
-            listarBilheteToolStripMenuItem.Size = new Size(270, 34);
-            listarBilheteToolStripMenuItem.Text = "Listar Bilhete";
-            listarBilheteToolStripMenuItem.Click += listarBilheteToolStripMenuItem_Click;
+            pnlConteudo.BackColor = Color.FromArgb(241, 245, 249);
+            pnlConteudo.Dock = DockStyle.Fill;
+            pnlConteudo.Location = new Point(220, 0);
+            pnlConteudo.Name = "pnlConteudo";
+            pnlConteudo.Size = new Size(1191, 548);
+            pnlConteudo.TabIndex = 1;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1067, 477);
-            Controls.Add(menuStrip1);
-            MainMenuStrip = menuStrip1;
+            BackColor = Color.FromArgb(241, 245, 249);
+            ClientSize = new Size(1411, 548);
+            Controls.Add(pnlConteudo);
+            Controls.Add(pnlSidebar);
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Form1";
-            menuStrip1.ResumeLayout(false);
-            menuStrip1.PerformLayout();
+            Text = "Gestão de eventos";
+            Load += Form1_Load;
+            pnlSidebar.ResumeLayout(false);
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion
 
-        private MenuStrip menuStrip1;
-        private ToolStripMenuItem arquivoToolStripMenuItem;
-        private ToolStripMenuItem sairToolStripMenuItem;
-        private ToolStripMenuItem eventoToolStripMenuItem;
-        private ToolStripMenuItem novoEventoToolStripMenuItem;
-        private ToolStripMenuItem listarEventoToolStripMenuItem;
-        private ToolStripMenuItem oradorToolStripMenuItem;
-        private ToolStripMenuItem novoOradorToolStripMenuItem;
-        private ToolStripMenuItem listarOradorToolStripMenuItem;
-        private ToolStripMenuItem participanteToolStripMenuItem;
-        private ToolStripMenuItem novoParticipanteToolStripMenuItem;
-        private ToolStripMenuItem listarParticipanteToolStripMenuItem;
-        private ToolStripMenuItem patrocinadorToolStripMenuItem;
-        private ToolStripMenuItem novoPatrocinadorToolStripMenuItem;
-        private ToolStripMenuItem listarPatrocinadorToolStripMenuItem;
-        private ToolStripMenuItem sessToolStripMenuItem;
-        private ToolStripMenuItem novaSessãoToolStripMenuItem;
-        private ToolStripMenuItem listarSessãoToolStripMenuItem;
-        private ToolStripMenuItem bilheteToolStripMenuItem;
-        private ToolStripMenuItem novoBilheteToolStripMenuItem;
-        private ToolStripMenuItem listarBilheteToolStripMenuItem;
+        private Panel pnlSidebar;
+        private Label lblLogo;
+        private Button btnEvento;
+        private Button btnOrador;
+        private Button btnParticipante;
+        private Button btnPatrocinador;
+        private Button btnSessao;
+        private Button btnBilhete;
+        private Button btnSair;
+        private Panel pnlConteudo;
     }
 }

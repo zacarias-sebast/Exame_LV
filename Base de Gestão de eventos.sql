@@ -2,20 +2,14 @@ CREATE DATABASE IF NOT EXISTS gestao_eventos
 CHARACTER SET utf8mb4
 default COLLATE utf8mb4_unicode_ci;
 
--- ============================================================
--- BANCO DE DADOS: Sistema de Gestão de Eventos
--- Compatível com MySQL 8.0+
--- ============================================================
-
-CREATE DATABASE IF NOT EXISTS gestao_eventos
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
-
 USE gestao_eventos;
 
--- ============================================================
--- TABELA 1: Evento
--- ============================================================
+create table usuario (
+id int not null primary key	auto_increment,
+nome varchar(20) not null,
+senha varchar(20)
+);
+
 CREATE TABLE Evento (
   IdEvento    INT  primary key NOT NULL AUTO_INCREMENT,
   Nome   VARCHAR(150)   NOT NULL,
@@ -34,29 +28,14 @@ CREATE TABLE Orador (
   Telefone      VARCHAR(20),
   Especialidade VARCHAR(150)
 );
-select nome, local, DataInicio, DataFim,  Capacidade, tipoevento, estado  from evento;
- select *from evento;
-UPDATE `evento` SET `Local` = 'Candombe' WHERE `evento`.`IdEvento` = 1;
 
-UPDATE evento SET nome=@nome, local=@local, DataInicio=@DataInicio,DataFim=@DataFim, Capacidade=@Capacidade, tipoevento=@tipoevento, estado=@estado WHERE IdEvento= @IdEvento ;
-
--- ============================================================
--- TABELA 6: Patrocinador
--- ============================================================
 CREATE TABLE Patrocinador (
   IdPatrocinador  INT primary key  NOT NULL AUTO_INCREMENT,
   Nome    VARCHAR(150)   NOT NULL,
   ValorPatrocinio float  NOT NULL CHECK (ValorPatrocinio >= 0),
   Beneficios   TEXT
 );
-select *from Orador;
 
-
-select *from  Patrocinador;
-
--- ============================================================
--- TABELA 2: Sessao
--- ============================================================
 CREATE TABLE Sessao (
   IdSessao    INT  NOT null primary key AUTO_INCREMENT,
   IdEvento int,
@@ -66,16 +45,7 @@ CREATE TABLE Sessao (
   Sala        VARCHAR(80)   NOT NULL,
   foreign key ( IdEvento) references  Evento( IdEvento) 
 );
- INSERT INTO  Sessao (Titulo,  HoraInicio,  HoraFim,  Sala,  IdEvento) 
- VALUES (@Titulo, @HoraInicio, @HoraFim,@Sala, @IdEvento);
-select *from sessao;
- SELECT s.IdSessao AS ID, s.Titulo AS Sessao, s.HoraInicio, s.HoraFim, s.Sala,
-  e.nome, e.Local, e.capacidade, e.tipoEvento, e.estado
-FROM Sessao s INNER JOIN evento e ON s.IdEvento = e.idEvento;
 
--- ============================================================
--- TABELA 4: Participante
--- ============================================================
 select *from Participante;
 CREATE TABLE Participante (
   IdParticipante INT  primary key NOT NULL AUTO_INCREMENT,
@@ -84,9 +54,6 @@ CREATE TABLE Participante (
   Telefone VARCHAR(20) not null
 );
 
--- ============================================================
--- TABELA 5: Bilhete
--- ============================================================
 CREATE TABLE Bilhete (
   IdEvento       INT ,
   IdParticipante INT,
@@ -121,3 +88,20 @@ FROM Bilhete b
 INNER JOIN Evento e ON b.IdEvento = e.IdEvento
 INNER JOIN Participante p ON b.IdParticipante = p.IdParticipante;
 
+ INSERT INTO  Sessao (Titulo,  HoraInicio,  HoraFim,  Sala,  IdEvento) 
+ VALUES (@Titulo, @HoraInicio, @HoraFim,@Sala, @IdEvento);
+select *from sessao;
+
+ SELECT s.IdSessao AS ID, s.Titulo AS Sessao, s.HoraInicio, s.HoraFim, s.Sala,
+  e.nome, e.Local, e.capacidade, e.tipoEvento, e.estado
+FROM Sessao s INNER JOIN evento e ON s.IdEvento = e.idEvento;
+
+select nome, local, DataInicio, DataFim,  Capacidade, tipoevento, estado  from evento;
+ select *from evento;
+ 
+UPDATE `evento` SET `Local` = 'Candombe' WHERE `evento`.`IdEvento` = 1;
+insert into usuario values(default, 'eugenio','1234');
+
+UPDATE evento SET nome=@nome, local=@local, DataInicio=@DataInicio,DataFim=@DataFim, 
+Capacidade=@Capacidade, tipoevento=@tipoevento, estado=@estado
+WHERE IdEvento= @IdEvento ;

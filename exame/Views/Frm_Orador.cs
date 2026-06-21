@@ -195,7 +195,7 @@ namespace exame.Views
                 linha.Cells["Especialidade"].Value?.ToString() ?? ""
             );
 
-           
+
             txtNomeOrador.Text = OradorParaEditar.Nome;
             txtEmail.Text = OradorParaEditar.Email;
             txtTelefone.Text = OradorParaEditar.Telefone;
@@ -212,6 +212,11 @@ namespace exame.Views
         private void button1_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void splitContainer1_Panel1_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

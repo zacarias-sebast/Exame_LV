@@ -16,6 +16,9 @@
     <Compile Update="Views\Frm_listar_Bilhete.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Views\Frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Views\Frm_Orador.cs">
       <SubType>Form</SubType>
     </Compile>

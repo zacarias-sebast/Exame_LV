@@ -63,3 +63,5 @@ C:\Users\Patrick\Documents\Projectos\exame\exame\bin\Debug\net10.0-windows\runti
 C:\Users\Patrick\Documents\Projectos\exame\exame\bin\Debug\net10.0-windows\runtimes\win-x64\native\qpdf.dll
 C:\Users\Patrick\Documents\Projectos\exame\exame\bin\Debug\net10.0-windows\runtimes\win-x86\native\QuestPdfSkia.dll
 C:\Users\Patrick\Documents\Projectos\exame\exame\bin\Debug\net10.0-windows\runtimes\win-x86\native\qpdf.dll
+C:\Users\Patrick\Documents\Projectos\exame\exame\obj\Debug\net10.0-windows\exame.sourcelink.json
+C:\Users\Patrick\Documents\Projectos\exame\exame\obj\Debug\net10.0-windows\exame.Views.Frm_Login.resources

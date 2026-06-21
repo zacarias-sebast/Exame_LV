@@ -1,4 +1,6 @@
 using exame.Views;
+using System;
+using System.Windows.Forms;
 
 namespace exame
 {
@@ -8,11 +10,17 @@ namespace exame
         {
             InitializeComponent();
         }
-
-        private void novoEventoToolStripMenuItem_Click(object sender, EventArgs e)
+        private void AbrirFormulario(Form formulario)
         {
-            Frm_Evento fv = new Frm_Evento();
-            fv.ShowDialog();
+            pnlConteudo.Controls.Clear();
+
+            formulario.TopLevel = false;
+            formulario.FormBorderStyle = FormBorderStyle.None;
+            formulario.Dock = DockStyle.Fill;
+            formulario.AutoScroll = true;
+
+            pnlConteudo.Controls.Add(formulario);
+            formulario.Show();
         }
 
         private void sairToolStripMenuItem_Click(object sender, EventArgs e)
@@ -22,64 +30,37 @@ namespace exame
 
         private void listarEventoToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            
-        }
-
-        private void novoOradorToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            Frm_Orador fv = new Frm_Orador();
-            fv.ShowDialog();
+            AbrirFormulario(new Frm_Evento());
         }
 
         private void listarOradorToolStripMenuItem_Click(object sender, EventArgs e)
         {
-
-        }
-
-        private void novoParticipanteToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            Frm_Participante pa = new Frm_Participante();
-            pa.ShowDialog();
+            AbrirFormulario(new Frm_Orador());
         }
 
         private void listarParticipanteToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            
-        }
-
-        private void novoPatrocinadorToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-
-
-            Frm_Patrocinador fg = new Frm_Patrocinador(); fg.ShowDialog();
+            AbrirFormulario(new Frm_Participante());
         }
 
         private void listarPatrocinadorToolStripMenuItem_Click(object sender, EventArgs e)
         {
-        }
-
-        private void novaSessãoToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            Frm_Sessao ses = new Frm_Sessao(); ses.ShowDialog();
+            AbrirFormulario(new Frm_Patrocinador());
         }
 
         private void listarSessãoToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            Frm_listar_Sessao ses = new Frm_listar_Sessao();
-            ses.ShowDialog();
-        }
-
-        private void novoBilheteToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            Frm_Bilhete bi = new Frm_Bilhete();
-            bi.ShowDialog();
+            AbrirFormulario(new Frm_listar_Sessao());
         }
 
         private void listarBilheteToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            Frm_listar_bilhte nom = new Frm_listar_bilhte(); nom.ShowDialog();
+            AbrirFormulario(new Frm_listar_bilhte());
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
 
         }
     }
 }
-

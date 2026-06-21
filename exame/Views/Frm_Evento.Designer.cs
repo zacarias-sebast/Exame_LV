@@ -320,6 +320,7 @@
             // tabelaListarEventos
             // 
             tabelaListarEventos.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            tabelaListarEventos.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             tabelaListarEventos.Location = new Point(-3, 342);
             tabelaListarEventos.Name = "tabelaListarEventos";
             tabelaListarEventos.RowHeadersWidth = 62;
